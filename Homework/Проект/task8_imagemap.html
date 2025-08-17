@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <title>Карта зображення – Фрукти</title>
+</head>
+<body>
+    <h1>Карта зображення з фруктами</h1>
+    <p>Натисніть на яблуко або банан, щоб перейти на відповідну сторінку у Вікіпедії:</p>
+    
+    <!-- Локальна картинка -->
+    <img src="images/fruits.jpg" alt="Яблуко і банан" usemap="#fruitmap" width="600">
+
+    <map name="fruitmap">
+        <!-- Яблуко -->
+        <area shape="circle" coords="180,220,70"
+              href="https://uk.wikipedia.org/wiki/Яблуко"
+              target="_blank" alt="Яблуко">
+        
+        <!-- Банан -->
+        <area shape="rect" coords="320,160,540,300"
+              href="https://uk.wikipedia.org/wiki/Банан"
+              target="_blank" alt="Банан">
+    </map>
+</body>
+</html>
